@@ -9,5 +9,15 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+
+    <!--CSP VIO TEST-->
+
+    <!--TRIGGER WITH A NONCE-->
+    <script>alert("This should trigger a violation!");</script>
+
+    <!--TRIGGER A VIOLATION USING AN EXTERNAL SCRIPT FROM ANOTHER -->
+
+    <script> "https://evil.com/malicious.js"</script>
+
   </body>
 </html>

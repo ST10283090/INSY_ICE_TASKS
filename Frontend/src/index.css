@@ -29,7 +29,7 @@ body {
   align-items: center;     /* centers vertically */
   min-width: 320px;
   min-height: 100vh;
-  background-color: #defff2; /* bg*/
+  background-color: #637d88; /* bg*/
   font-family: Georgia, 'Times New Roman', Times, serif;
   max-width: 100%;
  /* padding-top: 10px;
@@ -68,11 +68,11 @@ button:focus-visible {
   }
 
   body {
-    background-color: #ffb9d5; /* Keep pink background in light mode too */
+    background-color: #637d88; /* Keep pink background in light mode too */
   }
 
   button {
-    background-color: #ffb9d5;
+    background-color: #637d88;
   }
 }
 

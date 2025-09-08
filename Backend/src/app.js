@@ -16,9 +16,15 @@ app.use(express.json());
 
 // Routes
 const authRoutes = require("./routes/authRoutes");
+const postRoutes = require("./routes/postRoutes");
+const commentRoutes = require("./routes/commentRoutes");
 const { protect } = require("./middleware/authMiddleware");
 
 app.use("/api/auth", authRoutes);
+app.use("/api/posts", postRoutes);
+
+// Nested comments routes under posts (postId available via req.params)
+app.use("/api/posts/:postId/comments", commentRoutes);
 
 // Example protected route
 app.get("/api/protected", protect, (req, res) => {
